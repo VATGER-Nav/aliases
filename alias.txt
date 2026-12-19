@@ -103,6 +103,10 @@
 .hbr turn right $1 degrees
 .hc continue present heading
 .pd proceed direct $uc($1)
+.pd2 proceed direct $uc($1), thereafter $uc($2)
+.pd3 proceed direct $uc($1), thereafter $uc($2), thereafter $uc($3)
+.pd4 proceed direct $uc($1), thereafter $uc($2), thereafter $uc($3), thereafter $uc($4)
+.pd5 proceed direct $uc($1), thereafter $uc($2), thereafter $uc($3), thereafter $uc($4), thereafter $uc($5)
 .star cleared $star arrival
 .trans cleared $star transition
 .ri report speed
